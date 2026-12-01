@@ -3,6 +3,17 @@
 手持ちの雑誌をスマホで撮影 → 紙面を自動で平らに補正 → 本棚に保存。
 iPhone・iPad・Mac のブラウザで動く（ホーム画面に追加するとアプリのように使える）。ビルド不要・外部ライブラリは紙面検出の OpenCV.js（初回だけ CDN から約9MB）のみ。
 
+## 公開先
+
+- URL: **https://mjy7388beef-tool.github.io/magazine-shelf/**（GitHub Pages・main ブランチの直下を配信）
+- リポジトリ: https://github.com/mjy7388beef-tool/magazine-shelf （public。中身はアプリの部品だけで、撮った雑誌は各端末の中）
+- 日次ツール（`/nichiji/`）と同じサイトに同居している。キャッシュ名は `magshelf-` で始まるものだけ扱うこと。
+- 更新の送り方（`~/クロード/.tools/gh` でログイン済み）:
+
+```sh
+cd ~/クロード/雑誌スキャン && git add -A && git commit -m "変更内容" && git push
+```
+
 ## 動かし方
 
 カメラは **https か localhost** でしか使えない。iPhone で使うには https で公開する（GitHub Pages など）。
